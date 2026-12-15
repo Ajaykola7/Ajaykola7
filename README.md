@@ -4,6 +4,8 @@ AI engineer with an M.S. in Robotics (University at Buffalo). I build LLM agents
 
 Every number in these READMEs comes from running the code.
 
+**Looking for:** AI engineering roles, and founders who need a technical co-founder for an AI or robotics product. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/ajaykola7).
+
 **AI engineering**
 
 | Repo | What it shows |
@@ -25,5 +27,3 @@ Every number in these READMEs comes from running the code.
 | [warehouse-mapf](https://github.com/Ajaykola7/warehouse-mapf) | Multi-robot path finding: optimal Conflict-Based Search against fast prioritized planning, benchmarked on a warehouse map. |
 
 **Stack:** Python, C++, PyTorch, FastAPI, Anthropic / OpenAI / Gemini APIs, MCP, ROS, OpenCV, Docker, Linux
-
-[LinkedIn](https://linkedin.com/in/ajaykola7)
