@@ -16,6 +16,16 @@ Every number in these READMEs comes from running the code.
 | [rag-retrieval-bench](https://github.com/Ajaykola7/rag-retrieval-bench) | BM25, dense and hybrid retrieval scored on 118 labelled questions, with a paired bootstrap. The hybrid tops the table, but no method can be shown to beat plain BM25. |
 | [transformer-from-scratch](https://github.com/Ajaykola7/transformer-from-scratch) | A GPT-style transformer in NumPy with hand-written backprop, checked against finite differences and PyTorch. Learns to sort 8-digit lists, getting 1,000 of 1,000 held-out lists right. |
 
+**Machine vision and computer vision**
+
+| Repo | What it shows |
+|---|---|
+| [vision-guided-pick-place](https://github.com/Ajaykola7/vision-guided-pick-place) | A simulated SCARA cell with two cameras: calibration, part finding and grip correction. The upward camera cuts median placement error from 0.60 mm to 0.018 mm. |
+| [gasket-inspection](https://github.com/Ajaykola7/gasket-inspection) | Measures die-cut gaskets from a simulated backlit image. On 1,400 new parts, 1 of 700 bad ones escaped and no good ones were rejected. Includes a gauge R&R study. |
+| [camera-calibration-from-scratch](https://github.com/Ajaykola7/camera-calibration-from-scratch) | Zhang's calibration in NumPy, matching OpenCV. Shows that a low reprojection error can hide a wrong focal length. |
+| [marker-pose-estimation](https://github.com/Ajaykola7/marker-pose-estimation) | ArUco marker detection and 3D pose with sub-pixel corners, compared with OpenCV's detector, including where OpenCV wins. |
+| [surface-defect-detection](https://github.com/Ajaykola7/surface-defect-detection) | A contrast rule, a model of good parts only, and a small CNN, compared at 1% false rejects on simulated surfaces. |
+
 **Robotics**
 
 | Repo | What it shows |
