@@ -4,7 +4,7 @@ AI engineer with an M.S. in Robotics (University at Buffalo). I build LLM agents
 
 Every number in these READMEs comes from running the code.
 
-**Looking for:** AI engineering roles, and founders who need a technical co-founder for an AI or robotics product. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/ajaykola7).
+**Looking for:** machine vision, robotics and AI engineering roles. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/ajaykola7).
 
 **AI engineering**
 
