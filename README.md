@@ -16,6 +16,16 @@ Every number in these READMEs comes from running the code.
 | [rag-retrieval-bench](https://github.com/Ajaykola7/rag-retrieval-bench) | BM25, dense and hybrid retrieval scored on 118 labelled questions, with a paired bootstrap. The hybrid tops the table, but no method can be shown to beat plain BM25. |
 | [transformer-from-scratch](https://github.com/Ajaykola7/transformer-from-scratch) | A GPT-style transformer in NumPy with hand-written backprop, checked against finite differences and PyTorch. Learns to sort 8-digit lists, getting 1,000 of 1,000 held-out lists right. |
 
+**AI models, written from scratch**
+
+| Repo | What it shows |
+|---|---|
+| [llm-inference-engine](https://github.com/Ajaykola7/llm-inference-engine) | What sits between a trained model and a served answer: a key-value cache, continuous batching, prefix reuse and speculative decoding. The cache makes long generations 4.5 times faster, and continuous batching cuts the wait for a first token from 0.5 to 1.3 s down to 0.01 to 0.12 s. |
+| [llm-quantization](https://github.com/Ajaykola7/llm-quantization) | Round to nearest, GPTQ, AWQ and SmoothQuant applied to one GPT, from 8 bits down to 2. At 4 bits GPTQ costs 0.6% in perplexity for a file 7 times smaller. |
+| [mixture-of-experts-lm](https://github.com/Ajaykola7/mixture-of-experts-lm) | A language model that sends each token to 2 of 8 experts. It beats the dense model that does the same work per token (loss 1.468 against 1.519); without the balancing losses, 15 of 48 experts go almost idle. |
+| [preference-tuning](https://github.com/Ajaykola7/preference-tuning) | Teaching a model from noisy preference picks four ways: fine-tuning, DPO, a reward model with a policy gradient, and best-of-n. A simulated reader prefers the reward-model policy's stories to the starting model's 93% of the time. |
+| [diffusion-from-scratch](https://github.com/Ajaykola7/diffusion-from-scratch) | DDPM and flow matching trained on equal terms, with classifier-free guidance. Flow matching is better at every sampling budget, most of all with few steps. |
+
 **Machine vision and computer vision**
 
 | Repo | What it shows |
@@ -26,6 +36,17 @@ Every number in these READMEs comes from running the code.
 | [marker-pose-estimation](https://github.com/Ajaykola7/marker-pose-estimation) | ArUco marker detection and 3D pose with sub-pixel corners, compared with OpenCV's detector, including where OpenCV wins. |
 | [surface-defect-detection](https://github.com/Ajaykola7/surface-defect-detection) | A contrast rule, a model of good parts only, and a small CNN, compared at 1% false rejects on simulated surfaces. |
 
+**Vision models, written from scratch**
+
+| Repo | What it shows |
+|---|---|
+| [nerf-from-scratch](https://github.com/Ajaykola7/nerf-from-scratch) | NeRF and an Instant-NGP-style hash grid, checked against a ray tracer's exact depth. The hash grid reaches 31.5 dB in 8 minutes against 29.9 dB in 14, and the depth check exposes a see-through floor that the pictures hide. |
+| [self-supervised-depth](https://github.com/Ajaykola7/self-supervised-depth) | Depth from a single photo, learned from stereo pairs with no depth labels. Scored against LiDAR on a KITTI road it never saw: 13.4% relative error. |
+| [optical-flow-network](https://github.com/Ajaykola7/optical-flow-network) | A RAFT-style optical flow network trained on synthetic scenes. 0.60 px error against 2.67 px for OpenCV's best on new scenes, with an honest account of where it loses on real driving footage. |
+| [click-to-segment](https://github.com/Ajaykola7/click-to-segment) | Click on an object to get its outline, click again to correct it. Reaches 90% overlap in about 1.5 clicks, against about 7 for GrabCut. |
+| [vision-transformer-study](https://github.com/Ajaykola7/vision-transformer-study) | A Vision Transformer and a ResNet of the same size on Tiny ImageNet. The ResNet wins 52.6% to 43.8%, but with its patches shuffled the transformer keeps 29.9% where the ResNet falls to 4.7%. |
+| [interactive-colorization](https://github.com/Ajaykola7/interactive-colorization) | Colours black-and-white photos and lets you correct the result with clicks, with a browser demo. Ten colour hints halve the colour error. |
+
 **Robotics**
 
 | Repo | What it shows |
@@ -35,5 +56,19 @@ Every number in these READMEs comes from running the code.
 | [path-tracking-control](https://github.com/Ajaykola7/path-tracking-control) | Pure pursuit, Stanley and LQR on a bicycle model with steering limits, benchmarked across paths, speeds and sensor noise. |
 | [arm-kinematics](https://github.com/Ajaykola7/arm-kinematics) | Forward kinematics, Jacobian and inverse kinematics for a UR5. Solves 99.8% of 1,000 random reachable poses within 20 restarts. |
 | [warehouse-mapf](https://github.com/Ajaykola7/warehouse-mapf) | Multi-robot path finding: optimal Conflict-Based Search against fast prioritized planning, benchmarked on a warehouse map. |
+
+**Robotics: SLAM, estimation and control**
+
+| Repo | What it shows |
+|---|---|
+| [lidar-slam-cpp](https://github.com/Ajaykola7/lidar-slam-cpp) | 3D LiDAR SLAM in C++17 with no libraries. On a 694 m KITTI drive it drifts 0.31% and ends 7 cm from where it should after closing the loop. |
+| [stereo-visual-slam](https://github.com/Ajaykola7/stereo-visual-slam) | Stereo visual SLAM in NumPy on OpenCV features, with bundle adjustment and loop closure. Average position error 0.6 m on the same KITTI drive. |
+| [ros2-navigation-stack](https://github.com/Ajaykola7/ros2-navigation-stack) | Localization, planning and predictive control among walking people, with ROS 2 nodes. 197 of 200 simulated trips succeed, against 180 for a planned path with pure pursuit. |
+| [gnss-imu-fusion](https://github.com/Ajaykola7/gnss-imu-fusion) | An error-state Kalman filter for GPS and IMU on a real KITTI drive. A no-sliding constraint cuts the error during GPS outages about 9 times, from 58 m to 6.5 m. |
+| [multi-target-tracking](https://github.com/Ajaykola7/multi-target-tracking) | About ten targets in clutter, with probabilistic data association and a filter that notices turns. Tracking error (OSPA) 9.15 m against 11.05 m for nearest-neighbour association. |
+| [quadrotor-control](https://github.com/Ajaykola7/quadrotor-control) | Geometric SE(3) control with flatness feed-forward and minimum-snap planning. Holds a figure eight within 5 cm at 8 m/s, where a cascaded PID cannot follow. |
+| [trajectory-optimization](https://github.com/Ajaykola7/trajectory-optimization) | Cart-pole and acrobot swing-up with iLQR, DDP and direct collocation under motor limits, then LQR and MPC tracking on a system that is not quite the model. |
+| [manipulator-dynamics](https://github.com/Ajaykola7/manipulator-dynamics) | Dynamics of a 7-joint arm from first principles. An adaptive controller tracks 15 times closer than computed torque when the payload is unknown. |
+| [pursuit-evasion-game](https://github.com/Ajaykola7/pursuit-evasion-game) | The homicidal chauffeur differential game: solved numerically, played by hand-made strategies, and learned by self-play. The solved game shows how exploitable each learned player is. |
 
 **Stack:** Python, C++, PyTorch, FastAPI, Anthropic / OpenAI / Gemini APIs, MCP, ROS, OpenCV, Docker, Linux
