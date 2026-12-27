@@ -15,6 +15,9 @@ Every number in these READMEs comes from running the code.
 | [llm-eval-stats](https://github.com/Ajaykola7/llm-eval-stats) | Statistics for evals: confidence intervals, paired tests, clustered standard errors and power analysis. Shows why a 5-point gap on 200 items is usually noise. |
 | [rag-retrieval-bench](https://github.com/Ajaykola7/rag-retrieval-bench) | BM25, dense and hybrid retrieval scored on 118 labelled questions, with a paired bootstrap. The hybrid tops the table, but no method can be shown to beat plain BM25. |
 | [transformer-from-scratch](https://github.com/Ajaykola7/transformer-from-scratch) | A GPT-style transformer in NumPy with hand-written backprop, checked against finite differences and PyTorch. Learns to sort 8-digit lists, getting 1,000 of 1,000 held-out lists right. |
+| [llm-serving-stack](https://github.com/Ajaykola7/llm-serving-stack) | A server for a language model from the socket up: streaming HTTP, continuous batching, cancellation and a waiting line that refuses instead of stalling. Decoding 16 requests together serves 2,971 tokens a second, against 577 one at a time. |
+| [constrained-decoding](https://github.com/Ajaykola7/constrained-decoding) | Makes a model's output always fit a JSON schema, with a regex engine, a schema compiler and token masking written from scratch. All 12,000 constrained answers are valid and the check takes 0.5% of generation time; it also shows that a valid answer is not always a right one. |
+| [vector-search-from-scratch](https://github.com/Ajaykola7/vector-search-from-scratch) | An inverted file, product quantization and an HNSW graph in NumPy. On 100,000 story embeddings the graph finds 97.6% of the true nearest neighbours with 739 distances per query instead of 100,000. |
 
 **AI models, written from scratch**
 
@@ -25,6 +28,8 @@ Every number in these READMEs comes from running the code.
 | [mixture-of-experts-lm](https://github.com/Ajaykola7/mixture-of-experts-lm) | A language model that sends each token to 2 of 8 experts. It beats the dense model that does the same work per token (loss 1.468 against 1.519); without the balancing losses, 15 of 48 experts go almost idle. |
 | [preference-tuning](https://github.com/Ajaykola7/preference-tuning) | Teaching a model from noisy preference picks four ways: fine-tuning, DPO, a reward model with a policy gradient, and best-of-n. A simulated reader prefers the reward-model policy's stories to the starting model's 93% of the time. |
 | [diffusion-from-scratch](https://github.com/Ajaykola7/diffusion-from-scratch) | DDPM and flow matching trained on equal terms, with classifier-free guidance. Flow matching is better at every sampling budget, most of all with few steps. |
+| [lora-from-scratch](https://github.com/Ajaykola7/lora-from-scratch) | LoRA compared on equal terms with full fine-tuning, on a GPT taught to write Pig Latin. Rank 8 trains 3.6% of the model's values and takes the loss from 7.77 to 1.36, where training everything reaches 0.92; on 1% of the text LoRA wins, 1.60 against 2.25. |
+| [sparse-autoencoder-features](https://github.com/Ajaykola7/sparse-autoencoder-features) | Sparse autoencoders that rewrite a GPT's internal activations as a few features. With 4,096 features and 32 active per token the model's loss moves from 1.651 to 1.699, and swapping one token's feature moves the next prediction 19% of the way to the other token's, against 3 to 5% for random directions. |
 
 **Machine vision and computer vision**
 
