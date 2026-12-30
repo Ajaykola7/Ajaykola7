@@ -1,10 +1,25 @@
 ### Ajay Kola
 
-AI engineer with an M.S. in Robotics (University at Buffalo). I build LLM agents and the tooling around them (tool layers, safety checks, evals), and I work on classic robotics: state estimation, motion planning and control.
+AI engineer with an M.S. in Robotics (University at Buffalo). I build LLM agents that act in the physical world, and the robotics under them: machine vision, state estimation, planning and control.
 
 Every number in these READMEs comes from running the code.
 
-**Looking for:** machine vision, robotics and AI engineering roles. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/ajaykola7).
+**Looking for:** machine vision, robotics and AI engineering roles, and conversations with founders building AI for robots or agents. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/ajaykola7).
+
+**Start here**
+
+| Project | What it shows |
+|---|---|
+| [robot-agent-evals](https://github.com/Ajaykola7/robot-agent-evals) | An LLM agent drives a warehouse robot through tool calls behind a safety layer, scored on 12 scenarios. |
+| [robot-mcp-server](https://github.com/Ajaykola7/robot-mcp-server) | A Model Context Protocol server, written from the spec, that lets a model operate a pick-and-place robot behind safety checks. |
+| [vision-guided-pick-place](https://github.com/Ajaykola7/vision-guided-pick-place) | A two-camera robot cell: calibration, part finding and grip correction. Placement error falls from 0.60 mm to 0.018 mm. |
+| [lidar-slam-cpp](https://github.com/Ajaykola7/lidar-slam-cpp) | 3D LiDAR SLAM in C++17 with no libraries. 0.31% drift on a 694 m KITTI drive. |
+| [ros2-navigation-stack](https://github.com/Ajaykola7/ros2-navigation-stack) | Navigation among walking people, with ROS 2 nodes. 197 of 200 simulated trips succeed. |
+| [llm-serving-stack](https://github.com/Ajaykola7/llm-serving-stack) | An LLM server from the socket up. Batching 16 requests serves 2,971 tokens a second, against 577 one at a time. |
+
+<details>
+<summary><b>All 50 projects</b></summary>
+
 
 **AI engineering**
 
@@ -86,4 +101,6 @@ Every number in these READMEs comes from running the code.
 | [mpc-qp-cpp](https://github.com/Ajaykola7/mpc-qp-cpp) | Model predictive control in C++17 with its own quadratic-program solver. A cart and pole starting 2 cm from the end of its track stays on it, where a clipped regulator backs 13.5 cm off the end; a 40-step plan is solved in a median of 56 microseconds. |
 | [bipedal-walking-control](https://github.com/Ajaykola7/bipedal-walking-control) | Planning a biped's walk with preview control and keeping it upright with the capture point. With the ankle alone it survives a forward shove of 0.38 m/s, exactly what theory allows its foot; moving the next foot raises that to between 0.46 and 0.81 m/s. |
 
-**Stack:** Python, C++, PyTorch, FastAPI, Anthropic / OpenAI / Gemini APIs, MCP, ROS, OpenCV, Docker, Linux
+</details>
+
+**Stack:** Python, C++17, PyTorch, NumPy, OpenCV, ROS 2, MCP, Claude API, GitHub Actions, Linux
