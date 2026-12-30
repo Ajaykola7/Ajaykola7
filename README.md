@@ -30,6 +30,8 @@ Every number in these READMEs comes from running the code.
 | [diffusion-from-scratch](https://github.com/Ajaykola7/diffusion-from-scratch) | DDPM and flow matching trained on equal terms, with classifier-free guidance. Flow matching is better at every sampling budget, most of all with few steps. |
 | [lora-from-scratch](https://github.com/Ajaykola7/lora-from-scratch) | LoRA compared on equal terms with full fine-tuning, on a GPT taught to write Pig Latin. Rank 8 trains 3.6% of the model's values and takes the loss from 7.77 to 1.36, where training everything reaches 0.92; on 1% of the text LoRA wins, 1.60 against 2.25. |
 | [sparse-autoencoder-features](https://github.com/Ajaykola7/sparse-autoencoder-features) | Sparse autoencoders that rewrite a GPT's internal activations as a few features. With 4,096 features and 32 active per token the model's loss moves from 1.651 to 1.699, and swapping one token's feature moves the next prediction 19% of the way to the other token's, against 3 to 5% for random directions. |
+| [clip-from-scratch](https://github.com/Ajaykola7/clip-from-scratch) | A CLIP-style image and text model on a world of coloured shapes, small enough to say what it learned. It names colour and shape combinations it never saw about four times in five, but cannot tell a sentence from the same words rearranged (49.9%, a coin toss) until it is trained on the rearrangements (100%). |
+| [text-embeddings-from-scratch](https://github.com/Ajaykola7/text-embeddings-from-scratch) | A text embedding model trained from scratch with a contrastive loss. Given the first half of a story it puts the second half first among 10,000 passages 68.9% of the time, against 45.6% for BM25; vectors trained to be cut short keep 56.9% at a sixth of the length. |
 
 **Machine vision and computer vision**
 
@@ -40,6 +42,8 @@ Every number in these READMEs comes from running the code.
 | [camera-calibration-from-scratch](https://github.com/Ajaykola7/camera-calibration-from-scratch) | Zhang's calibration in NumPy, matching OpenCV. Shows that a low reprojection error can hide a wrong focal length. |
 | [marker-pose-estimation](https://github.com/Ajaykola7/marker-pose-estimation) | ArUco marker detection and 3D pose with sub-pixel corners, compared with OpenCV's detector, including where OpenCV wins. |
 | [surface-defect-detection](https://github.com/Ajaykola7/surface-defect-detection) | A contrast rule, a model of good parts only, and a small CNN, compared at 1% false rejects on simulated surfaces. |
+| [multi-view-geometry-from-scratch](https://github.com/Ajaykola7/multi-view-geometry-from-scratch) | How a camera moved between two pictures, in NumPy: eight-point and five-point solvers, RANSAC and a final polish. On a real KITTI drive it finds the direction of travel to 0.84 degrees, against 1.46 for OpenCV on the same matches. |
+| [hand-eye-calibration](https://github.com/Ajaykola7/hand-eye-calibration) | Where a camera sits on a robot's gripper: three solvers and pixel refinement, scored in a simulated cell where the truth is known. The solvers agree to 0.03 mm, while tilting the camera through 40 degrees in place of 5 makes the answer about 16 times better. |
 
 **Vision models, written from scratch**
 
@@ -51,6 +55,7 @@ Every number in these READMEs comes from running the code.
 | [click-to-segment](https://github.com/Ajaykola7/click-to-segment) | Click on an object to get its outline, click again to correct it. Reaches 90% overlap in about 1.5 clicks, against about 7 for GrabCut. |
 | [vision-transformer-study](https://github.com/Ajaykola7/vision-transformer-study) | A Vision Transformer and a ResNet of the same size on Tiny ImageNet. The ResNet wins 52.6% to 43.8%, but with its patches shuffled the transformer keeps 29.9% where the ResNet falls to 4.7%. |
 | [interactive-colorization](https://github.com/Ajaykola7/interactive-colorization) | Colours black-and-white photos and lets you correct the result with clicks, with a browser demo. Ten colour hints halve the colour error. |
+| [object-detection-from-scratch](https://github.com/Ajaykola7/object-detection-from-scratch) | An object detector for cat and dog heads, with the scoring written out too: overlap, non-maximum suppression and average precision. 94.3% average precision on photos it never saw; cropping and relighting the training photos is worth 19 points. |
 
 **Robotics**
 
@@ -61,6 +66,9 @@ Every number in these READMEs comes from running the code.
 | [path-tracking-control](https://github.com/Ajaykola7/path-tracking-control) | Pure pursuit, Stanley and LQR on a bicycle model with steering limits, benchmarked across paths, speeds and sensor noise. |
 | [arm-kinematics](https://github.com/Ajaykola7/arm-kinematics) | Forward kinematics, Jacobian and inverse kinematics for a UR5. Solves 99.8% of 1,000 random reachable poses within 20 restarts. |
 | [warehouse-mapf](https://github.com/Ajaykola7/warehouse-mapf) | Multi-robot path finding: optimal Conflict-Based Search against fast prioritized planning, benchmarked on a warehouse map. |
+| [collision-detection-cpp](https://github.com/Ajaykola7/collision-detection-cpp) | GJK distance, EPA penetration depth and a bounding-box tree in C++17 with no dependencies. Agrees with closed-form answers to 1e-9 or better on 1.2 million random pairs, and the tree needs a thirty-fifth of the box tests of sort-and-sweep at 30,000 boxes. |
+| [imitation-learning-policies](https://github.com/Ajaykola7/imitation-learning-policies) | Teaching a robot by demonstration when the demonstrations disagree: regression, a mixture density network, a diffusion policy and DAgger. Regression averages the two ways round an obstacle and hits it 18.6% of the time; the diffusion policy reaches the goal 97.1% of the time. |
+| [ppo-from-scratch](https://github.com/Ajaykola7/ppo-from-scratch) | PPO with every part switched off in turn, against hand-written controllers. The full method matches an energy controller on a pendulum swing-up (-143 against -142); without scaled rewards it learns nothing, and treating the time limit as a failure leaves it at -700. |
 
 **Robotics: SLAM, estimation and control**
 
@@ -75,5 +83,7 @@ Every number in these READMEs comes from running the code.
 | [trajectory-optimization](https://github.com/Ajaykola7/trajectory-optimization) | Cart-pole and acrobot swing-up with iLQR, DDP and direct collocation under motor limits, then LQR and MPC tracking on a system that is not quite the model. |
 | [manipulator-dynamics](https://github.com/Ajaykola7/manipulator-dynamics) | Dynamics of a 7-joint arm from first principles. An adaptive controller tracks 15 times closer than computed torque when the payload is unknown. |
 | [pursuit-evasion-game](https://github.com/Ajaykola7/pursuit-evasion-game) | The homicidal chauffeur differential game: solved numerically, played by hand-made strategies, and learned by self-play. The solved game shows how exploitable each learned player is. |
+| [mpc-qp-cpp](https://github.com/Ajaykola7/mpc-qp-cpp) | Model predictive control in C++17 with its own quadratic-program solver. A cart and pole starting 2 cm from the end of its track stays on it, where a clipped regulator backs 13.5 cm off the end; a 40-step plan is solved in a median of 56 microseconds. |
+| [bipedal-walking-control](https://github.com/Ajaykola7/bipedal-walking-control) | Planning a biped's walk with preview control and keeping it upright with the capture point. With the ankle alone it survives a forward shove of 0.38 m/s, exactly what theory allows its foot; moving the next foot raises that to between 0.46 and 0.81 m/s. |
 
 **Stack:** Python, C++, PyTorch, FastAPI, Anthropic / OpenAI / Gemini APIs, MCP, ROS, OpenCV, Docker, Linux
